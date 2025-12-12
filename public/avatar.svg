@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#7c5cff"/>
+      <stop offset="1" stop-color="#ff7ab6"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="20" fill="#081024"/>
+  <circle cx="100" cy="80" r="36" fill="url(#g)" opacity="0.95" />
+  <circle cx="86" cy="72" r="5" fill="#fff" opacity="0.9"/>
+  <circle cx="115" cy="72" r="5" fill="#fff" opacity="0.9"/>
+  <path d="M78 98 q22 18 44 0" stroke="#071125" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <text x="100" y="160" font-size="14" text-anchor="middle" fill="#9aa4b2">Aria Balaei</text>
+</svg>

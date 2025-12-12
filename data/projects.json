@@ -1,0 +1,29 @@
+[
+  {
+    "id": "cosmic-canvas",
+    "title": "Cosmic Canvas",
+    "short": "Generative art playground with interactive particles.",
+    "description": "A small interactive playground that generates colorful particle systems controlled by mouse and audio input. Built with canvas and subtle physics for playful visuals.",
+    "tags": ["generative", "canvas", "creative"],
+    "url": "#",
+    "content": "Cosmic Canvas is a generative art experiment that reacts to input and demonstrates shader-like lighting with 2D particles."
+  },
+  {
+    "id": "wobble-portfolio",
+    "title": "Wobble Portfolio",
+    "short": "A playful CSS-driven portfolio layout.",
+    "description": "A portfolio layout with delightful micro-interactions, CSS wobble effects, and an accessible responsive design.",
+    "tags": ["css", "design"],
+    "url": "#",
+    "content": "Wobble Portfolio experiments with gentle, accessible motion and fun typography to give personality to projects."
+  },
+  {
+    "id": "mini-game",
+    "title": "Mini Game",
+    "short": "Tiny multiplayer puzzle demo (coming soon).",
+    "description": "A compact, playful multiplayer puzzle designed to be fast to pick up and hard to put down. This is a demo placeholder for a future release.",
+    "tags": ["game", "multiplayer"],
+    "url": "#",
+    "content": "Mini Game is a placeholder for a future interactive multiplayer demo built with WebSockets."
+  }
+]

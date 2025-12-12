@@ -1,0 +1,17 @@
+{
+  "name": "ariabalaei-website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
+    "next": "^14.0.0",
+    "nodemailer": "^7.0.11",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
